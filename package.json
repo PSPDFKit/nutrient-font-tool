@@ -1,6 +1,6 @@
 {
   "name": "@nutrient-sdk/font-tool",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Create dynamic font bundles for Nutrient PDF SDK",
   "type": "module",
   "bin": {
